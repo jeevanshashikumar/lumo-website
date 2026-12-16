@@ -346,6 +346,10 @@ code {
   padding: 14px 0;
 }
 
+.download-notice[hidden] {
+  display: none;
+}
+
 .notice-inner {
   display: flex;
   align-items: center;
