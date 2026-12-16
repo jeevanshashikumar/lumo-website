@@ -1,371 +1,125 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LUMO — Intelligent PC Workload Scheduler &amp; Priority Engine</title>
-  <meta name="description" content="LUMO keeps low-powered and multi-tasking PCs responsive with priority-aware workload scheduling, live CPU telemetry, and safe bounded concurrency. Download LUMO for Windows, macOS, and Linux." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Download LUMO — Intelligent PC Workload Scheduler &amp; Priority Engine</title>
+  <meta name="description" content="Download LUMO for Windows, macOS, and Linux. Lightweight desktop app priority engine, workload scheduler, and live CPU &amp; memory telemetry.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Sticky Navigation -->
-  <header class="navbar">
-    <div class="container nav-inner">
-      <a href="#top" class="brand">
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="LUMO Home">
         <span class="brand-mark" aria-hidden="true">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-            <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="4" y="4" width="16" height="16" rx="3"></rect>
+            <rect x="9" y="9" width="6" height="6" rx="1"></rect>
+            <path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"></path>
           </svg>
         </span>
-        <span>LUMO</span>
+        <span class="brand-name">LUMO</span>
       </a>
 
-      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#platforms">Platforms</a>
+        <a href="#setup">Quick Start</a>
         <a href="#features">Features</a>
-        <a href="#architecture">How It Works</a>
-        <a href="#download">Download</a>
-        <a href="#faq">Safety &amp; FAQ</a>
       </nav>
 
-      <div class="nav-actions">
-        <a href="https://zero-waste-computing.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-outline-white btn-sm">Web Control Center</a>
-        <a href="./LUMO_PC_App.zip" download="LUMO_PC_App.zip" class="btn btn-white btn-sm" id="navDownloadBtn">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-            <polyline points="7 10 12 15 17 10"></polyline>
-            <line x1="12" y1="15" x2="12" y2="3"></line>
-          </svg>
-          Download .zip
-        </a>
-        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
-            <line x1="3" y1="6" x2="21" y2="6"></line>
-            <line x1="3" y1="12" x2="21" y2="12"></line>
-            <line x1="3" y1="18" x2="21" y2="18"></line>
-          </svg>
-        </button>
-      </div>
+      <a href="downloads/LUMO_PC_App.zip" download="LUMO_PC_App.zip" class="btn btn-navy btn-sm js-download-trigger">
+        <span>Download</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+          <polyline points="7 10 12 15 17 10"></polyline>
+          <line x1="12" y1="15" x2="12" y2="3"></line>
+        </svg>
+      </a>
     </div>
   </header>
 
-  <!-- Hero Section -->
   <main id="top">
+    <!-- Hero Section (WhatsApp Download inspired clean layout) -->
     <section class="hero">
       <div class="container hero-grid">
-        <div>
-          <span class="eyebrow">
-            <span class="dot-pulse" aria-hidden="true"></span>
-            Application-Level PC Scheduler &amp; Telemetry
-          </span>
-          <h1>Keep your PC fast under heavy compute load.</h1>
-          <p class="hero-lead">
-            <strong>LUMO</strong> prioritizes interactive desktop applications, monitors real-time CPU &amp; background load via <code class="mono">psutil</code>, and bounds concurrent workloads cleanly—without unsafe kernel drivers or system overrides.
+        <div class="hero-copy">
+          <p class="eyebrow">LUMO Desktop</p>
+          <h1>Download LUMO for your PC</h1>
+          <p class="hero-subtitle">
+            Keep your computer fast and responsive. LUMO prioritizes urgent apps, schedules heavy workloads without thrashing, and tracks live CPU &amp; RAM telemetry.
           </p>
 
-          <div class="hero-cta-row">
-            <a href="./LUMO_PC_App.zip" download="LUMO_PC_App.zip" class="btn btn-white" id="heroDownloadBtn">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <div class="hero-actions">
+            <a id="primaryDownloadBtn" href="downloads/LUMO_PC_App.zip" download="LUMO_PC_App.zip" class="btn btn-navy btn-lg js-download-trigger">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
                 <polyline points="7 10 12 15 17 10"></polyline>
                 <line x1="12" y1="15" x2="12" y2="3"></line>
               </svg>
-              Download LUMO for PC (.zip)
+              <span id="primaryDownloadLabel">Download for Windows</span>
             </a>
-            <a href="#download" class="btn btn-outline-white">View 3-Step Install Guide</a>
+            <a href="#platforms" class="btn btn-outline btn-lg">Other platforms</a>
           </div>
 
-          <div class="hero-meta">
-            <span>
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              Windows, macOS &amp; Linux
-            </span>
-            <span>
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              54.9 KB Installer Package
-            </span>
-            <span>
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
-              Python 3.9+ Ready
-            </span>
-          </div>
+          <p class="hero-meta">
+            <span><strong>LUMO_PC_App.zip</strong> (55 KB)</span>
+            <span class="dot" aria-hidden="true">&bull;</span>
+            <span>Requires Python 3.10+</span>
+            <span class="dot" aria-hidden="true">&bull;</span>
+            <span>Runs locally at 127.0.0.1:5000</span>
+          </p>
         </div>
 
-        <!-- Interactive Navy & White Control Card Preview -->
-        <aside class="preview-card" aria-label="Interactive LUMO Scheduler Preview">
-          <div class="preview-header">
-            <div class="preview-title">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="3" y="3" width="18" height="18" rx="3"></rect>
-                <path d="M8 12h8"></path>
-                <path d="M12 8v8"></path>
-              </svg>
-              LUMO Live Control Preview
-            </div>
-            <span class="status-pill" id="previewPolicyBadge">Priority + Aging</span>
-          </div>
-
-          <div class="policy-tabs" role="tablist" aria-label="Preview Scheduler Policy">
-            <button type="button" class="policy-tab active" data-policy="priority">Priority + Aging</button>
-            <button type="button" class="policy-tab" data-policy="sjf">SJF</button>
-            <button type="button" class="policy-tab" data-policy="adaptive">Adaptive</button>
-          </div>
-
-          <div class="preview-metrics">
-            <div class="metric-box">
-              <div class="metric-label">Latency Gain</div>
-              <div class="metric-val" id="metricLatency">90%+</div>
-            </div>
-            <div class="metric-box">
-              <div class="metric-label">BG CPU Load</div>
-              <div class="metric-val" id="metricCpu">24.6%</div>
-            </div>
-            <div class="metric-box">
-              <div class="metric-label">Worker Cap</div>
-              <div class="metric-val" id="metricWorkers">2 / 2</div>
-            </div>
-          </div>
-
-          <div class="queue-list" id="previewQueueList"></div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- Key Highlights Strip -->
-    <section class="stats-strip" aria-label="Key Software Capabilities">
-      <div class="container stats-grid">
-        <div class="stat-item">
-          <div class="stat-number">Up to 90%+</div>
-          <div class="stat-desc">Faster dispatch for priority interactive apps over batch compute tasks</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-number">3 Policies</div>
-          <div class="stat-desc">Switch live between FIFO, Priority + Anti-Starvation Aging, and SJF</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-number">1–4 Workers</div>
-          <div class="stat-desc">Bounded &amp; adaptive concurrency stops RAM contention before freezes</div>
-        </div>
-        <div class="stat-item">
-          <div class="stat-number">Zero Kernel Risk</div>
-          <div class="stat-desc">Pure application-level scheduler—never touches OS drivers or system files</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Features Section -->
-    <section class="section" id="features">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Core Capabilities</span>
-          <h2>Everything included in LUMO Desktop</h2>
-          <p>Built for students, developers, and low-RAM laptops that need smooth foreground responsiveness while running background workloads.</p>
-        </div>
-
-        <div class="features-grid">
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
-                <line x1="8" y1="6" x2="21" y2="6"></line>
-                <line x1="8" y1="12" x2="21" y2="12"></line>
-                <line x1="8" y1="18" x2="21" y2="18"></line>
-                <circle cx="4" cy="6" r="1"></circle>
-                <circle cx="4" cy="12" r="1"></circle>
-                <circle cx="4" cy="18" r="1"></circle>
-              </svg>
-            </div>
-            <h3>PC Software &amp; App Priority</h3>
-            <p>Scans running processes and installed desktop software locally via <code class="mono">psutil</code> so you can prioritize which applications run first.</p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
-                <circle cx="12" cy="12" r="9"></circle>
-                <polyline points="12 7 12 12 15 15"></polyline>
-              </svg>
-            </div>
-            <h3>Intelligent Workload Schedulers</h3>
-            <p>Switch cleanly between <strong>FIFO</strong>, <strong>Priority-Aware with Aging</strong>, and <strong>Shortest Job First (SJF)</strong> to minimize queue wait time.</p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
-                <path d="M22 12h-4l-3 9L9 3l-3 9H2"></path>
-              </svg>
-            </div>
-            <h3>Live CPU &amp; Background Telemetry</h3>
-            <p>Continuously tracks active CPU utilization, background CPU pressure, and available system memory with both Light and Dark UI themes.</p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
-                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
-                <rect x="9" y="9" width="6" height="6"></rect>
-              </svg>
-            </div>
-            <h3>Bounded &amp; Adaptive Concurrency</h3>
-            <p>Enforces a controlled pool of 1, 2, or 4 worker threads and automatically throttles extra jobs when CPU or RAM pressure rises.</p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-              </svg>
-            </div>
-            <h3>Project Safety &amp; Boundaries</h3>
-            <p>Strict user-space design: LUMO never overrides OS kernel schedulers, force-kills critical system services, or runs external telemetry tracking.</p>
-          </article>
-
-          <article class="feature-card">
-            <div class="feature-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                <polyline points="7 10 12 15 17 10"></polyline>
-                <line x1="12" y1="15" x2="12" y2="3"></line>
-              </svg>
-            </div>
-            <h3>1-Click Local PC Setup</h3>
-            <p>Includes <code class="mono">INSTALL_AND_RUN_LUMO.bat</code> and <code class="mono">install_and_run_lumo.sh</code> to set up <code class="mono">.venv</code>, install Flask &amp; psutil, and open the local UI.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- Architecture & Scheduling Logic -->
-    <section class="section section-alt" id="architecture">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">How LUMO Works</span>
-          <h2>Predictable scheduling without starvation</h2>
-          <p>Instead of letting heavy batch tasks hijack every CPU core, LUMO orders execution in user space and protects interactive applications.</p>
-        </div>
-
-        <div class="arch-grid">
-          <div class="arch-card">
-            <h3>1. Anti-Starvation Priority &amp; SJF</h3>
-            <ul class="arch-list">
-              <li>
-                <span class="check-dot" aria-hidden="true">1</span>
-                <span><strong>Priority Tiers:</strong> Tasks run as High (Priority 3), Normal (Priority 2), or Low/Background (Priority 1) alongside live app scanner rankings.</span>
-              </li>
-              <li>
-                <span class="check-dot" aria-hidden="true">2</span>
-                <span><strong>Anti-Starvation Aging:</strong> Low-priority jobs gradually accumulate effective priority over wait time so background work never freezes permanently.</span>
-              </li>
-              <li>
-                <span class="check-dot" aria-hidden="true">3</span>
-                <span><strong>Shortest Job First (SJF):</strong> Short interactive workloads jump ahead of long compute batches to keep UI response snappy.</span>
-              </li>
-            </ul>
-            <div class="formula-box mono">
-              Effective Priority = Base Priority + (Wait Time &times; Aging Factor &alpha;)
-            </div>
-          </div>
-
-          <div class="arch-card">
-            <h3>2. Local PC Agent + Web Control Center</h3>
-            <ul class="arch-list">
-              <li>
-                <span class="check-dot" aria-hidden="true">1</span>
-                <span><strong>Full Desktop Engine:</strong> Installing <code class="mono">LUMO_PC_App.zip</code> runs Flask + <code class="mono">psutil</code> directly on <code class="mono">http://127.0.0.1:5000</code> for live OS process access.</span>
-              </li>
-              <li>
-                <span class="check-dot" aria-hidden="true">2</span>
-                <span><strong>Instant Desktop Shortcut:</strong> On Windows, the batch installer automatically creates a <strong>LUMO</strong> Desktop shortcut for one-click launches later.</span>
-              </li>
-              <li>
-                <span class="check-dot" aria-hidden="true">3</span>
-                <span><strong>Cloud Demo Bridge:</strong> Prefer to inspect the UI first? Open the live <a href="https://zero-waste-computing.vercel.app" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; font-weight: 700; color: #1E3A8A;">Web Control Center</a> anytime.</span>
-              </li>
-            </ul>
-            <div class="formula-box mono">
-              Local Backend Endpoint: http://127.0.0.1:5000 &bull; CORS Ready
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Download Section (Navy Band) -->
-    <section class="section section-navy" id="download">
-      <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Get LUMO Desktop</span>
-          <h2>Download &amp; install LUMO on your PC</h2>
-          <p>Download the self-contained installer ZIP below. Everything required to run LUMO locally on Windows, macOS, or Linux is inside.</p>
-        </div>
-
-        <div class="download-panel">
-          <div class="download-box">
-            <div class="os-tabs" role="tablist" aria-label="Operating System Setup">
-              <button type="button" class="os-tab active" data-os="windows">Windows 10 / 11</button>
-              <button type="button" class="os-tab" data-os="unix">macOS / Linux</button>
+        <!-- Clean Navy & White App Preview Card -->
+        <div class="hero-preview" aria-label="LUMO Control Center preview">
+          <div class="preview-window">
+            <div class="preview-topbar">
+              <div class="preview-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="preview-title">LUMO Control Center</span>
+              <span class="preview-badge">Localhost</span>
             </div>
 
-            <ol class="steps-list">
-              <li>
-                <span class="step-num">1</span>
-                <div>
-                  <strong>Download the archive</strong><br />
-                  Click <em>Download LUMO_PC_App.zip</em> to save the 54.9 KB installer package.
+            <div class="preview-body">
+              <div class="preview-stat-row">
+                <div class="preview-stat">
+                  <span class="stat-label">Scheduler Mode</span>
+                  <strong class="stat-value">Priority + SJF</strong>
                 </div>
-              </li>
-              <li>
-                <span class="step-num">2</span>
-                <div>
-                  <strong>Extract the folder</strong><br />
-                  <span id="installStep2Text">Extract LUMO_PC_App.zip to any folder on your PC.</span>
+                <div class="preview-stat">
+                  <span class="stat-label">Cache Hits</span>
+                  <strong class="stat-value">SHA-256 Safe</strong>
                 </div>
-              </li>
-              <li>
-                <span class="step-num">3</span>
-                <div>
-                  <strong>Launch with 1 click</strong><br />
-                  <span id="installStep3Text">Double-click INSTALL_AND_RUN_LUMO.bat to create a local virtual environment, install dependencies, add a Desktop shortcut, and launch LUMO.</span>
-                  <div class="cmd-box">
-                    <code class="mono" id="installCommandText">INSTALL_AND_RUN_LUMO.bat</code>
-                    <button type="button" class="copy-btn" id="copyCommandBtn">Copy</button>
+              </div>
+
+              <div class="preview-list">
+                <div class="preview-item">
+                  <div>
+                    <strong>Foreground App</strong>
+                    <span>Priority 3 &middot; Instant Dispatch</span>
                   </div>
+                  <span class="pill-tag">High</span>
                 </div>
-              </li>
-            </ol>
-
-            <a href="./LUMO_PC_App.zip" download="LUMO_PC_App.zip" class="btn btn-white" id="sectionDownloadBtn">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                <polyline points="7 10 12 15 17 10"></polyline>
-                <line x1="12" y1="15" x2="12" y2="3"></line>
-              </svg>
-              Download LUMO_PC_App.zip (54.9 KB)
-            </a>
-          </div>
-
-          <div class="package-card">
-            <div>
-              <h3 style="font-size: 1.25rem; font-weight: 800; color: var(--navy-900); margin-bottom: 6px;">Inside LUMO_PC_App.zip</h3>
-              <p style="font-size: 0.92rem; color: var(--text-muted);">Clean desktop bundle with zero unnecessary build files.</p>
-
-              <pre class="file-tree mono">LUMO_PC_App/
-├── INSTALL_AND_RUN_LUMO.bat   (Windows 1-click installer)
-├── install_and_run_lumo.sh    (macOS / Linux installer)
-├── app.py                     (Flask backend &amp; API server)
-├── engine.py                  (Scheduler &amp; psutil telemetry)
-├── requirements.txt           (Flask&gt;=3.0.0, psutil&gt;=5.9.0)
-├── QUICK_START_PC.txt         (Offline setup instructions)
-├── templates/index.html       (LUMO Control Center UI)
-└── static/                    (app.js &amp; style.css)</pre>
-            </div>
-
-            <div>
-              <div style="font-size: 0.78rem; font-weight: 700; color: var(--navy-900); margin-bottom: 6px;">Package Verification (SHA-256)</div>
-              <div class="checksum-box mono">
-                b5dad4532a16634a751f36ac64e733800b446994f2a5c8c6107c74ba4fdbe9ca
+                <div class="preview-item">
+                  <div>
+                    <strong>Matrix &amp; Media Worker</strong>
+                    <span>Bounded Pool &middot; Anti-Starvation</span>
+                  </div>
+                  <span class="pill-tag pill-soft">Balanced</span>
+                </div>
+                <div class="preview-item">
+                  <div>
+                    <strong>Background Batch</strong>
+                    <span>Throttled under memory load</span>
+                  </div>
+                  <span class="pill-tag pill-soft">Low</span>
+                </div>
               </div>
             </div>
           </div>
@@ -373,74 +127,165 @@
       </div>
     </section>
 
-    <!-- Safety & FAQ -->
-    <section class="section" id="faq">
+    <!-- Download Toast Feedback -->
+    <div id="downloadNotice" class="download-notice" role="status" aria-live="polite" hidden>
+      <div class="container notice-inner">
+        <span>
+          <strong>Downloading LUMO_PC_App.zip</strong> &mdash; Extract the folder and launch the installer for your OS below.
+        </span>
+        <button type="button" id="closeNoticeBtn" class="notice-close" aria-label="Dismiss message">&times;</button>
+      </div>
+    </div>
+
+    <!-- Platform Download Cards (Simple & Direct like WhatsApp Download) -->
+    <section id="platforms" class="section platforms-section">
       <div class="container">
-        <div class="section-header">
-          <span class="section-kicker">Safety &amp; Questions</span>
-          <h2>Frequently Asked Questions</h2>
-          <p>Clear answers on how LUMO operates on your computer and stays strictly within safe application boundaries.</p>
+        <div class="section-head">
+          <h2>Choose your operating system</h2>
+          <p>One lightweight package includes automated setup launchers for desktop platforms.</p>
         </div>
 
-        <div class="faq-list">
-          <div class="faq-item open">
-            <button type="button" class="faq-trigger">
-              <span>Does LUMO modify Windows kernel or system files?</span>
-              <span aria-hidden="true">+</span>
-            </button>
-            <div class="faq-panel">
-              No. LUMO operates exclusively at the application layer inside a local Python virtual environment (<code class="mono">.venv</code>). It never installs kernel drivers, alters registry boot paths, or terminates protected operating system processes.
+        <div class="platform-grid">
+          <!-- Windows -->
+          <article class="platform-card" data-os="windows">
+            <div class="card-top">
+              <div class="os-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M3 5.5L10.5 4.4V11.5H3V5.5ZM11.5 4.2L21 2.8V11.5H11.5V4.2ZM3 12.5H10.5V19.6L3 18.5V12.5ZM11.5 12.5H21V21.2L11.5 19.8V12.5Z"/>
+                </svg>
+              </div>
+              <span class="os-tag">Desktop</span>
             </div>
+            <h3>Windows</h3>
+            <p class="card-req">Windows 10 or newer &middot; Python 3.10+</p>
+            <p class="card-desc">
+              Extract the archive and double-click <code>INSTALL_AND_RUN_LUMO.bat</code>. Creates a Desktop shortcut and starts LUMO automatically.
+            </p>
+            <a href="downloads/LUMO_PC_App.zip" download="LUMO_PC_App.zip" class="btn btn-navy btn-block js-download-trigger">
+              Download for Windows
+            </a>
+          </article>
+
+          <!-- macOS -->
+          <article class="platform-card" data-os="mac">
+            <div class="card-top">
+              <div class="os-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="4" width="20" height="14" rx="2"></rect>
+                  <line x1="2" y1="20" x2="22" y2="20"></line>
+                </svg>
+              </div>
+              <span class="os-tag">Desktop</span>
+            </div>
+            <h3>macOS</h3>
+            <p class="card-req">macOS &middot; Python 3.10+</p>
+            <p class="card-desc">
+              Extract the folder, open Terminal inside it, and run <code>bash install_and_run_lumo.sh</code> to launch in your browser.
+            </p>
+            <a href="downloads/LUMO_PC_App.zip" download="LUMO_PC_App.zip" class="btn btn-navy btn-block js-download-trigger">
+              Download for macOS
+            </a>
+          </article>
+
+          <!-- Linux -->
+          <article class="platform-card" data-os="linux">
+            <div class="card-top">
+              <div class="os-icon" aria-hidden="true">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="4 17 10 11 4 5"></polyline>
+                  <line x1="12" y1="19" x2="20" y2="19"></line>
+                </svg>
+              </div>
+              <span class="os-tag">Desktop</span>
+            </div>
+            <h3>Linux</h3>
+            <p class="card-req">Ubuntu / Debian / Fedora &middot; Python 3.10+</p>
+            <p class="card-desc">
+              Sets up an isolated <code>.venv</code>, installs Flask and psutil, and opens LUMO at <code>http://127.0.0.1:5000</code>.
+            </p>
+            <a href="downloads/LUMO_PC_App.zip" download="LUMO_PC_App.zip" class="btn btn-navy btn-block js-download-trigger">
+              Download for Linux
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Start Band (Navy Blue Surface) -->
+    <section id="setup" class="section setup-band">
+      <div class="container">
+        <div class="section-head section-head-light">
+          <h2>Up and running in 3 simple steps</h2>
+          <p>No complex configuration. Everything runs locally on your machine.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h3>Download &amp; Extract</h3>
+            <p>Click any download button to get <code>LUMO_PC_App.zip</code> and extract the folder to your PC.</p>
           </div>
 
-          <div class="faq-item">
-            <button type="button" class="faq-trigger">
-              <span>Why should I download the PC .zip instead of using only the website?</span>
-              <span aria-hidden="true">+</span>
-            </button>
-            <div class="faq-panel">
-              Web browsers cannot directly inspect your PC's running processes for security reasons. Installing <code class="mono">LUMO_PC_App.zip</code> locally enables <code class="mono">psutil</code> telemetry so LUMO can read real hardware CPU/RAM utilization and scan your active desktop software cleanly on <code class="mono">http://127.0.0.1:5000</code>.
-            </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h3>Run the Launcher</h3>
+            <p>Run <code>INSTALL_AND_RUN_LUMO.bat</code> on Windows, or <code>bash install_and_run_lumo.sh</code> on macOS/Linux.</p>
           </div>
 
-          <div class="faq-item">
-            <button type="button" class="faq-trigger">
-              <span>What are the PC requirements to install LUMO?</span>
-              <span aria-hidden="true">+</span>
-            </button>
-            <div class="faq-panel">
-              Windows 10/11, macOS, or Linux with <strong>Python 3.9 or newer</strong> installed. Running <code class="mono">INSTALL_AND_RUN_LUMO.bat</code> automatically downloads <code class="mono">Flask</code> and <code class="mono">psutil</code> into an isolated <code class="mono">.venv</code> folder.
-            </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h3>Open Control Center</h3>
+            <p>Your browser opens <code>http://127.0.0.1:5000</code> automatically with live telemetry and app priority controls.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Features -->
+    <section id="features" class="section features-section">
+      <div class="container">
+        <div class="section-head">
+          <h2>Built for speed on everyday hardware</h2>
+          <p>Zero Waste Computing reduces wait time for critical tasks without unsafe system overrides.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <h3>Priority &amp; SJF Scheduling</h3>
+            <p>Dispatches urgent interactive tasks first using Priority-Aware and Shortest Job First queues with anti-starvation aging.</p>
           </div>
 
-          <div class="faq-item">
-            <button type="button" class="faq-trigger">
-              <span>How does LUMO prevent low-priority apps from freezing forever?</span>
-              <span aria-hidden="true">+</span>
-            </button>
-            <div class="faq-panel">
-              LUMO applies an anti-starvation aging factor (&alpha;) to queued background workloads so their effective priority increases as wait time grows, ensuring all jobs eventually finish without starving.
-            </div>
+          <div class="feature-card">
+            <h3>Adaptive Concurrency</h3>
+            <p>Bounds worker pools and throttles heavy background jobs when CPU or RAM contention rises to prevent system thrashing.</p>
+          </div>
+
+          <div class="feature-card">
+            <h3>SHA-256 Safe Memoization</h3>
+            <p>Caches repeated deterministic workloads with verified 12-character SHA-256 integrity keys for near-instant retrieval.</p>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Footer -->
-  <footer class="footer">
+  <!-- Minimal Footer -->
+  <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <strong style="color: #FFFFFF;">LUMO</strong> &mdash; Application-Level Workload Scheduler &amp; PC Telemetry
+      <div class="footer-brand">
+        <span class="brand-name">LUMO</span>
+        <span class="footer-copy">Intelligent Workload Scheduler &amp; App Priority Engine</span>
       </div>
       <div class="footer-links">
-        <a href="./LUMO_PC_App.zip" download="LUMO_PC_App.zip">Download PC (.zip)</a>
-        <a href="https://zero-waste-computing.vercel.app" target="_blank" rel="noopener noreferrer">Web Control Center</a>
-        <a href="https://github.com/jeevanshashikumar" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#platforms">Platforms</a>
+        <a href="#setup">Quick Start</a>
+        <a href="#features">Features</a>
+        <a href="https://github.com/jeevanshashikumar/lumo-website" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="downloads/LUMO_PC_App.zip" download="LUMO_PC_App.zip" class="js-download-trigger">Download ZIP</a>
       </div>
     </div>
   </footer>
 
-  <script src="./script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>

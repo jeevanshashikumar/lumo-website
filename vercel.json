@@ -1,7 +1,7 @@
 {
   "headers": [
     {
-      "source": "/LUMO_PC_App.zip",
+      "source": "/downloads/LUMO_PC_App.zip",
       "headers": [
         {
           "key": "Content-Disposition",

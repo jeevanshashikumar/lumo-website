@@ -1,10 +1,11 @@
-# LUMO — Official Software Overview & Download Website
+# LUMO — Download Website
 
-Static product showcase and desktop installer download website for **LUMO**, styled in a **Navy Blue & White** palette.
+Simple, WhatsApp-Download-inspired desktop download website for **LUMO**, styled in a **Navy Blue & White** palette.
 
 ## Contents
-- `index.html` — Product overview, interactive scheduler policy preview, safety boundaries, and 3-step PC installation guide
-- `styles.css` — Responsive Navy Blue (`#0A192F`) & White (`#FFFFFF`) design system
-- `script.js` — Interactive policy switcher, OS installation tabs, copy-to-clipboard command, and FAQ accordion
-- `LUMO_PC_App.zip` — Direct desktop installer bundle for Windows (`INSTALL_AND_RUN_LUMO.bat`) and macOS/Linux (`install_and_run_lumo.sh`)
+- `index.html` — Clean landing & download page with OS auto-detection, platform cards (Windows, macOS, Linux), 3-step quick start, and core features
+- `styles.css` — Navy Blue (`#06101F`, `#0A192F`, `#0F274A`, `#163768`) & White (`#FFFFFF`) design system
+- `script.js` — OS detection for primary download button/card and download notice banner
+- `downloads/LUMO_PC_App.zip` — Direct desktop installer bundle for Windows (`INSTALL_AND_RUN_LUMO.bat`) and macOS/Linux (`install_and_run_lumo.sh`)
 - `vercel.json` — Vercel static download header rules
+- `.nojekyll` — Direct static serving for GitHub Pages
